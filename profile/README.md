@@ -1,4 +1,4 @@
-# KBY-AI: Face Recognition, Liveness Detection, and ID Verification SDKs
+## 👋 Welcome to KBY-AI Repository: Face Recognition, Liveness Detection, and ID Verification SDKs
 
 KBY-AI develops biometric and identity verification SDKs, including face recognition, face liveness detection, ID document recognition, ID document liveness detection, license plate recognition (LPR), and palm recognition.
 
@@ -12,13 +12,12 @@ See the [NIST FRTE 1:1 report](https://pages.nist.gov/frvt/html/frvt11.html).
 ![KBY-AI results in the NIST FRTE 1:1 evaluation, 2024-12-20](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
 
 ## Resources
-
-- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
-- **Hugging Face:** [KBY-AI on Hugging Face](https://huggingface.co/kby-ai)
-- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
-- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com)
-- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
-- **Docker Hub:** [KBY-AI Docker images](https://hub.docker.com/u/kbyai)
+- 🆔 **ID Document Liveness Detection (Linux):** [Try Here](https://web.kby-ai.com)   <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
+- 🤗 **Hugging Face:** [Visit Here](https://huggingface.co/kby-ai)  
+- 📚 **Products & Resources:** [Browse Here](https://github.com/kby-ai/Product)  
+- 🛟 **Help Center:** [Read Here](https://docs.kby-ai.com)  
+- 💼 **KYC Verification Demo (Android):** [Check It Out](https://github.com/kby-ai/KYC-Verification-Demo-Android)  
+- 🙋‍♀️ **Docker Hub:** [Explore Here](https://hub.docker.com/u/kbyai)  
 
 ## Products
 
@@ -98,13 +97,13 @@ See the [NIST FRTE 1:1 report](https://pages.nist.gov/frvt/html/frvt11.html).
 
 - [Fire/Smoke Detection - Linux](https://github.com/kby-ai/Fire-Smoke-Detection-Docker)
 
-## Contact
+## 📞 Contact Us
 
 For licensing, integration support, or custom development, contact the KBY-AI team:
 
-- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
-- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
-- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
-- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
+🧙 **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
+🧙 **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
+🧙 **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
+🧙 **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
 
 [![Visitors](https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2Fkby-ai&countColor=%23263759)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fkby-ai)
