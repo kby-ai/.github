@@ -80,6 +80,7 @@ Our facial recognition algorithm is ranked among the top globally by NIST in the
 - [Face Tracker - Windows](https://github.com/kby-ai/Face-Tracker-Windows)
 #### 9. Palm Recognition<br/>
 - [Palmprint Recognition - Android](https://github.com/kby-ai/PalmRecognition-Android)
+- [Palmprint Recognition - iOS](https://github.com/kby-ai/Palmprint-Recognition-iOS)
 - [Palmprint Recognition - Linux](https://github.com/kby-ai/Palmprint-Recognition-Linux)
 - [Palmvein Recognition - Linux](https://github.com/kby-ai/Palmvein-Recognition-Docker)
 #### 10. Computer Vision Products
