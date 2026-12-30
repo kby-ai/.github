@@ -101,9 +101,9 @@ See the [NIST FRTE 1:1 report](https://pages.nist.gov/frvt/html/frvt11.html).
 
 For licensing, integration support, or custom development, contact the KBY-AI team:
 
-🧙 **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
-🧙 **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
-🧙 **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
-🧙 **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
+🧙 **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)</br>
+🧙 **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)</br>
+🧙 **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
+🧙 **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
 
 [![Visitors](https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2Fkby-ai&countColor=%23263759)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fkby-ai)
